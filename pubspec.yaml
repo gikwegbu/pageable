@@ -1,0 +1,27 @@
+name: pageable
+description: A generic, flexible, API-agnostic pagination container for Flutter and Dart. Supports dynamic field mapping, meta overflow, infinite scroll append, and full JSON serialisation.
+version: 0.0.2
+homepage: https://github.com/gikwegbu/pageable
+repository: https://github.com/gikwegbu/pageable
+issue_tracker: https://github.com/gikwegbu/pageable/issues
+license: MIT
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+platforms:
+  android:
+  ios:
+  web:
+  macos:
+  linux:
+  windows:
+
+dependencies:
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.24.0
